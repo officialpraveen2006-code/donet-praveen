@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>मानव सेवा फाउंडेशन | बच्चों के लिए भोजन सेवा</title>
+<link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Hind',sans-serif;color:#2c2119;background:#fffdf9;overflow-x:hidden}
+:root{--red:#b8291e;--orange:#f59b23;--blue:#0f2b5e;--cream:#fff8ec;--gold:#ffbc32}
+a{text-decoration:none}
+
+/* Top Bar */
+.top{background:linear-gradient(90deg,#0f2b5e,#1a428a,#0f2b5e);color:#fff;text-align:center;padding:10px;font-size:14px;font-weight:600;letter-spacing:0.3px}
+
+/* Header */
+header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,0.95);backdrop-filter:blur(10px);display:flex;justify-content:space-between;align-items:center;padding:14px 6%;box-shadow:0 4px 25px rgba(15,43,94,0.08)}
+.logo{display:flex;align-items:center;gap:12px}
+.symbol{width:50px;height:50px;border-radius:50%;background:linear-gradient(135deg,#fff0d4,#ffe1aa);border:2px solid #f5b942;display:grid;place-items:center;font-size:26px;box-shadow:0 4px 12px rgba(245,155,35,0.2)}
+.logo h2{font-size:21px;color:#a8221b;font-weight:800;line-height:1.1}
+.logo small{display:block;color:#0f2b5e;font-size:11px;font-weight:700;letter-spacing:2px;margin-top:2px}
+nav{display:flex;gap:24px}
+nav a{font-size:15px;color:#173568;font-weight:700;transition:0.25s}
+nav a:hover{color:#b8291e}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:50px;padding:14px 28px;background:linear-gradient(135deg,#ffc43b,#f27413);color:#2d1606;font-size:16px;font-weight:800;cursor:pointer;box-shadow:0 8px 20px rgba(242,116,19,0.3);transition:all 0.3s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(242,116,19,0.42)}
+.bluebtn{display:inline-flex;align-items:center;justify-content:center;background:#0f2b5e;color:#fff;padding:14px 26px;border-radius:50px;font-size:16px;font-weight:700;box-shadow:0 8px 20px rgba(15,43,94,0.22);transition:all 0.3s ease}
+.bluebtn:hover{background:#183e82;transform:translateY(-2px)}
+
+/* Hero Section */
+.hero{min-height:640px;display:flex;align-items:center;padding:80px 7%;background:linear-gradient(95deg,#fffaf0 0%,rgba(255,248,235,0.94) 44%,rgba(255,248,235,0.2) 85%),url('https://images.unsplash.com/photo-1542810634-71277d95dcbb?auto=format&fit=crop&w=1800&q=85') center/cover no-repeat}
+.hero-content{max-width:650px}
+.tag{display:inline-block;background:#ffebc2;color:#992d14;border:1px solid #f7cf86;border-radius:30px;padding:8px 18px;font-weight:700;font-size:14px;margin-bottom:20px}
+.hero h1{font-size:clamp(42px,5.8vw,70px);line-height:1.16;color:#a8221b;font-weight:800}
+.hero h1 span{color:#0f2b5e}
+.hero p{font-size:18px;line-height:1.85;margin:22px 0 30px;color:#3d2f25;max-width:560px;font-weight:500}
+.hero-buttons{display:flex;gap:14px;flex-wrap:wrap}
+
+/* Sections Common */
+section{padding:85px 7%}
+.heading{text-align:center;max-width:720px;margin:0 auto 48px}
+.heading small{display:inline-block;background:#fff0d6;color:#c95b12;padding:5px 14px;border-radius:20px;font-size:14px;font-weight:800;margin-bottom:8px}
+.heading h2{font-size:clamp(30px,4vw,44px);color:#0f2b5e;font-weight:800;margin:8px 0}
+.heading p{color:#6e6154;font-size:16px;line-height:1.8}
+
+/* About Section */
+.about{background:#fff8eb;display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.about-img-wrap{position:relative}
+.about img{width:100%;height:440px;object-fit:cover;border-radius:24px;box-shadow:0 20px 45px rgba(48,35,24,0.14);border:6px solid #fff}
+.about h2{font-size:38px;color:#a8221b;font-weight:800;margin:12px 0 18px;line-height:1.25}
+.about p{font-size:16px;line-height:1.95;color:#5e5146;margin-bottom:18px}
+
+/* Mission Cards */
+.mission{background:#f4f7fc}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.card{border:1px solid #eadbc8;border-radius:22px;padding:18px;background:#fff;box-shadow:0 12px 30px rgba(15,43,94,0.06);transition:all 0.35s ease}
+.card:hover{transform:translateY(-8px);box-shadow:0 18px 40px rgba(15,43,94,0.12)}
+.card img{width:100%;height:230px;object-fit:cover;border-radius:16px}
+.card h3{color:#a8221b;font-size:23px;font-weight:800;margin:16px 0 8px}
+.card p{color:#6b5f54;font-size:15px;line-height:1.8}
+
+/* Donation Section */
+.donation{background:linear-gradient(135deg,#fff4dc,#fffbf4)}
+.amounts{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;max-width:1050px;margin:0 auto}
+.amount{background:#fff;border:2px solid #efe0c4;border-radius:22px;padding:30px 14px;text-align:center;box-shadow:0 8px 24px rgba(0,0,0,0.04);transition:all 0.3s ease}
+.amount.active,.amount:hover{border-color:#e8871e;background:#fffdf8;box-shadow:0 14px 32px rgba(232,135,30,0.18);transform:translateY(-5px)}
+.amount h3{font-size:38px;color:#0f2b5e;font-weight:800}
+.amount p{font-size:14px;color:#6e6052;font-weight:600;margin:8px 0 18px}
+.amount button{background:linear-gradient(135deg,#c93024,#a31d13);color:#fff;border:0;padding:11px 24px;border-radius:30px;font-size:15px;font-weight:700;cursor:pointer;transition:0.25s}
+.amount button:hover{transform:scale(1.04)}
+
+.custom{max-width:520px;margin:35px auto 0;background:#fff;border:1px solid #eedec3;border-radius:22px;padding:30px;text-align:center;box-shadow:0 12px 30px rgba(0,0,0,0.05)}
+.custom h3{color:#0f2b5e;font-size:21px;font-weight:800}
+.custom input{width:100%;padding:15px;border:2px solid #e6d7c1;border-radius:12px;margin:16px 0;font-size:18px;font-family:'Hind',sans-serif;text-align:center;outline:none;transition:0.25s}
+.custom input:focus{border-color:#f59b23}
+
+/* Payment Section */
+.payment{max-width:920px;margin:auto;padding:38px;background:#fff;border:1px solid #ead9c4;border-radius:26px;display:grid;grid-template-columns:1.1fr 0.9fr;gap:35px;align-items:center;box-shadow:0 18px 45px rgba(15,43,94,0.08)}
+.payment h3{font-size:30px;color:#0f2b5e;font-weight:800;margin-bottom:14px;line-height:1.3}
+.payment p{line-height:1.9;color:#5e5247;font-size:16px;margin:10px 0}
+.selected-badge{display:inline-block;background:#fff2d6;color:#b8291e;font-weight:800;font-size:20px;padding:4px 14px;border-radius:10px;border:1px solid #f5cb7a}
+.qr{background:linear-gradient(135deg,#fff8eb,#ffefd1);padding:24px;border-radius:20px;text-align:center;border:1px solid #f2dbb3}
+.qr img{width:220px;height:220px;object-fit:contain;background:#fff;border-radius:14px;padding:8px;box-shadow:0 6px 18px rgba(0,0,0,0.08)}
+.qr-placeholder{padding:36px 14px;background:#fff;border:2px dashed #e7a53c;border-radius:14px}
+.qr-placeholder h3{font-size:20px;margin:8px 0 4px}
+.qr p{font-weight:700;color:#0f2b5e;margin-top:12px}
+
+/* Gallery */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.gallery img{width:100%;height:260px;object-fit:cover;border-radius:20px;box-shadow:0 10px 25px rgba(0,0,0,0.08);transition:0.35s ease}
+.gallery img:hover{transform:scale(1.03)}
+
+/* Impact Banner */
+.impact{background:linear-gradient(135deg,#0f2b5e,#19418a);text-align:center;color:#fff}
+.impact h2{font-size:clamp(30px,4vw,42px);font-weight:800;margin-bottom:16px}
+.impact p{max-width:720px;margin:0 auto 28px;font-size:17px;line-height:1.95;color:#e6edff}
+
+/* Clean Premium Footer (Without Contact Placeholders) */
+footer{background:#1b1513;color:#fff;padding:55px 7% 24px}
+.footer-grid{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:40px;margin-bottom:35px}
+.footer-brand{max-width:460px}
+footer h3{color:#ffbd46;font-size:22px;margin-bottom:12px}
+footer p{font-size:15px;color:#d6c7b8;line-height:1.9}
+.footer-links{display:flex;gap:24px;flex-wrap:wrap;margin-top:10px}
+.footer-links a{font-size:15px;color:#e6d8ca;font-weight:600;transition:0.2s}
+.footer-links a:hover{color:#ffbd46}
+.copy{text-align:center;border-top:1px solid rgba(255,255,255,0.14);padding-top:20px;font-size:13px;color:#b8a796}
+
+/* Floating CTA */
+.floating{position:fixed;bottom:20px;right:20px;background:linear-gradient(135deg,#199450,#11703b);color:#fff;padding:14px 24px;border-radius:50px;font-size:15px;font-weight:800;z-index:99;box-shadow:0 8px 24px rgba(17,112,59,0.35);transition:0.3s}
+.floating:hover{transform:translateY(-3px)}
+
+/* Responsive */
+@media(max-width:850px){
+nav{display:none}
+.about{grid-template-columns:1fr}
+.cards{grid-template-columns:1fr 1fr}
+.amounts{grid-template-columns:1fr 1fr}
+.payment{grid-template-columns:1fr}
+.gallery{grid-template-columns:1fr 1fr}
+}
+@media(max-width:500px){
+header{padding:12px 4%}
+.logo h2{font-size:17px}
+.hero{min-height:580px;padding:55px 6%;background-position:62% center}
+.hero h1{font-size:40px}
+.hero p{font-size:15px;background:rgba(255,255,255,0.85);padding:12px;border-radius:12px}
+section{padding:60px 6%}
+.cards{grid-template-columns:1fr}
+.amount h3{font-size:30px}
+.gallery{grid-template-columns:1fr}
+.gallery img{height:230px}
+.payment{padding:22px}
+.about h2{font-size:30px}
+}
+</style>
+</head>
+
+<body>
+
+<div class="top">❤️ आपका छोटा सा सहयोग, ज़रूरतमंद बच्चों के लिए बड़ी खुशी ❤️</div>
+
+<header>
+<div class="logo">
+<div class="symbol">🤝</div>
+<div><h2>मानव सेवा फाउंडेशन</h2><small>सेवा • सहयोग • मानवता</small></div>
+</div>
+<nav>
+<a href="#home">होम</a>
+<a href="#about">हमारे बारे में</a>
+<a href="#mission">हमारा मिशन</a>
+<a href="#donate">दान करें</a>
+<a href="#gallery">सेवा कार्य</a>
+</nav>
+<a href="#donate" class="btn">दान करें ❤️</a>
+</header>
+
+<!-- मुख्य बैनर -->
+<div class="hero" id="home">
+<div class="hero-content">
+<div class="tag">🙏 मानव सेवा फाउंडेशन की पहल</div>
+<h1>हर बच्चे को मिले<br><span>भरपेट भोजन</span></h1>
+<p>
+हमारा संकल्प है कि कोई भी ज़रूरतमंद बच्चा भूखा न सोए।
+आइए, मानव सेवा फाउंडेशन के साथ जुड़कर ग़रीब और ज़रूरतमंद बच्चों के भोजन
+सेवा अभियान में अपना सहयोग दें।
+</p>
+<div class="hero-buttons">
+<a href="#donate" class="btn">❤️ अभी दान करें</a>
+<a href="#about" class="bluebtn">हमारे बारे में जानें</a>
+</div>
+</div>
+</div>
+
+<!-- परिचय -->
+<section class="about" id="about">
+<div class="about-img-wrap">
+<img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=1000&q=85" alt="मुस्कुराते हुए ज़रूरतमंद बच्चे">
+</div>
+<div>
+<small style="color:#c95b12;font-weight:800;font-size:15px">हमारे बारे में</small>
+<h2>बच्चों की मुस्कान ही हमारी सबसे बड़ी खुशी</h2>
+<p>
+मानव सेवा फाउंडेशन का उद्देश्य सड़क किनारे रहने वाले ग़रीब बच्चों,
+ज़रूरतमंद परिवारों और समाज के कमजोर वर्गों तक नियमित रूप से
+ताज़ा और पौष्टिक भोजन पहुँचाना है।
+</p>
+<p>
+हम मानते हैं कि मानवता की सच्ची पहचान सेवा और सहयोग में है।
+आपके छोटे से योगदान से किसी भूखे बच्चे का पेट भर सकता है और
+उसके चेहरे पर मुस्कान आ सकती है।
+</p>
+<a href="#donate" class="btn">सेवा में सहयोग करें</a>
+</div>
+</section>
+
+<!-- मिशन -->
+<section class="mission" id="mission">
+<div class="heading">
+<small>हमारा मिशन</small>
+<h2>सेवा के तीन मुख्य संकल्प</h2>
+<p>आइए मिलकर ग़रीब बच्चों और ज़रूरतमंद परिवारों के लिए सेवा का हाथ बढ़ाएं।</p>
+</div>
+<div class="cards">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=800&q=85" alt="ज़रूरतमंद बच्चों को भोजन वितरण">
+<h3>ताज़ा और पौष्टिक भोजन</h3>
+<p>ग़रीब और बेसहारा बच्चों को रोज़ाना स्वच्छ, गरम और पौष्टिक भोजन उपलब्ध कराने में सहयोग करें।</p>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=800&q=85" alt="बच्चों के साथ सेवा कार्य">
+<h3>पोषण और स्वास्थ्य</h3>
+<p>बढ़ते बच्चों के अच्छे स्वास्थ्य के लिए उन्हें संतुलित आहार, फल और दूध उपलब्ध कराने की पहल।</p>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?auto=format&fit=crop&w=800&q=85" alt="प्यार और मानवता का सहयोग">
+<h3>प्यार और अपनापन</h3>
+<p>हर ज़रूरतमंद बच्चे को सम्मान, प्यार और एक बेहतर कल देने के अभियान का हिस्सा बनें।</p>
+</div>
+</div>
+</section>
+
+<!-- डोनेशन -->
+<section class="donation" id="donate">
+<div class="heading">
+<small>आपका सहयोग अनमोल है</small>
+<h2>अपनी श्रद्धा अनुसार दान करें</h2>
+<p>आप ₹10 से भी मानव सेवा की इस पहल में अपना योगदान दे सकते हैं।</p>
+</div>
+
+<div class="amounts">
+<div class="amount">
+<h3>₹10</h3><p>छोटा सा सहयोग</p>
+<button onclick="choose(10,this)">दान करें</button>
+</div>
+<div class="amount">
+<h3>₹51</h3><p>एक बच्चे का भोजन</p>
+<button onclick="choose(51,this)">दान करें</button>
+</div>
+<div class="amount active">
+<h3>₹101</h3><p>विशेष भोजन सहयोग</p>
+<button onclick="choose(101,this)">दान करें</button>
+</div>
+<div class="amount">
+<h3>₹501</h3><p>अनेक बच्चों की मुस्कान</p>
+<button onclick="choose(501,this)">दान करें</button>
+</div>
+</div>
+
+<div class="custom">
+<h3>अपनी इच्छा अनुसार राशि चुनें</h3>
+<input type="number" id="customAmount" min="1" placeholder="दान राशि दर्ज करें (₹)">
+<button class="btn" onclick="customDonate()">आगे बढ़ें ❤️</button>
+</div>
+</section>
+
+<!-- भुगतान -->
+<section id="payment">
+<div class="heading">
+<small>आसान और सुरक्षित भुगतान</small>
+<h2>स्कैन करें और दान करें</h2>
+<p>नीचे दिए गए आधिकारिक QR कोड या UPI से सीधा सहयोग करें।</p>
+</div>
+<div class="payment">
+<div>
+<h3>आपका सहयोग, बच्चों की मुस्कान ❤️</h3>
+<p>मानव सेवा फाउंडेशन के भोजन सेवा अभियान में अपना अमूल्य योगदान दें।</p>
+<p><b>संस्था:</b> मानव सेवा फाउंडेशन</p>
+<p><b>चुनी गई राशि:</b> <span id="selected" class="selected-badge">₹101</span></p>
+<div style="margin-top:20px">
+<button class="btn" onclick="payNow()">UPI से भुगतान करें</button>
+</div>
+</div>
+<div class="qr">
+<img src="your-payment-qr.png" alt="आधिकारिक भुगतान QR कोड"
+onerror="this.style.display='none';document.getElementById('qrHelp').style.display='block'">
+<div id="qrHelp" class="qr-placeholder">
+<div style="font-size:46px">📱</div>
+<h3>अपना QR कोड लगाएं</h3>
+<p style="font-size:13px;color:#77685a;font-weight:500">अपनी वास्तविक QR इमेज फाइल जोड़ें</p>
+</div>
+<p>किसी भी UPI ऐप से स्कैन करें</p>
+</div>
+</div>
+</section>
+
+<!-- फोटो गैलरी -->
+<section id="gallery">
+<div class="heading">
+<small>सेवा और समर्पण</small>
+<h2>खुशियों के कुछ पल</h2>
+<p>इन मासूम चेहरों की मुस्कान ही हमारी असली प्रेरणा और पूंजी है।</p>
+</div>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1542810634-71277d95dcbb?auto=format&fit=crop&w=800&q=85" alt="मुस्कुराते हुए ग़रीब बच्चे">
+<img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=800&q=85" alt="बच्चों की खुशी">
+<img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=800&q=85" alt="ज़रूरतमंद बच्चे">
+<img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=800&q=85" alt="भोजन सेवा अभियान">
+<img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=800&q=85" alt="बच्चों का साथ">
+<img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=800&q=85" alt="मानव सेवा और सहयोग">
+</div>
+</section>
+
+<!-- अंतिम अपील -->
+<section class="impact">
+<h2>आइए, मिलकर सेवा का संकल्प लें ❤️</h2>
+<p>
+आपका छोटा सा सहयोग किसी भूखे और ज़रूरतमंद बच्चे के लिए
+बड़ी मदद बन सकता है। मानव सेवा फाउंडेशन के साथ
+जुड़ें और मानवता की इस नेक पहल को आगे बढ़ाएं।
+</p>
+<a href="#donate" class="btn">अभी दान करें</a>
+</section>
+
+<footer>
+<div class="footer-grid">
+<div class="footer-brand">
+<h3>❤️ मानव सेवा फाउंडेशन</h3>
+<p style="color:#ffbd46;font-weight:700;margin-bottom:6px">सेवा • सहयोग • मानवता</p>
+<p>ग़रीब बच्चों और ज़रूरतमंद परिवारों तक भोजन और खुशियां पहुँचाने की एक निस्वार्थ पहल।</p>
+</div>
+<div>
+<h3 style="font-size:18px">महत्वपूर्ण लिंक</h3>
+<div class="footer-links">
+<a href="#home">होम</a>
+<a href="#about">हमारे बारे में</a>
+<a href="#mission">हमारा मिशन</a>
+<a href="#donate">दान करें</a>
+<a href="#gallery">सेवा कार्य</a>
+</div>
+</div>
+</div>
+<div class="copy">© 2026 मानव सेवा फाउंडेशन | सर्वाधिकार सुरक्षित</div>
+</footer>
+
+<a href="#donate" class="floating">❤️ दान करें</a>
+
+<script>
+const UPI_ID="YOUR-UPI-ID@BANK";
+const PAYEE="Manav Seva Foundation";
+let amount=101;
+
+function choose(value,button){
+amount=value;
+document.querySelectorAll('.amount').forEach(x=>x.classList.remove('active'));
+button.parentElement.classList.add('active');
+document.getElementById('selected').innerText="₹"+amount;
+document.getElementById('payment').scrollIntoView({behavior:'smooth'});
+}
+
+function customDonate(){
+let value=Number(document.getElementById('customAmount').value);
+if(!Number.isFinite(value)||value<1){
+alert("कृपया सही दान राशि दर्ज करें।");
+return;
+}
+amount=value;
+document.getElementById('selected').innerText="₹"+amount;
+document.getElementById('payment').scrollIntoView({behavior:'smooth'});
+}
+
+function payNow(){
+if(UPI_ID==="YOUR-UPI-ID@BANK"){
+alert("पहले अपनी वास्तविक UPI ID कोड में जोड़ें।");
+return;
+}
+let params=new URLSearchParams({
+pa:UPI_ID,
+pn:PAYEE,
+am:amount.toFixed(2),
+cu:"INR",
+tn:"Food Donation"
+});
+window.location.href="upi://pay?"+params.toString();
+}
+</script>
+</body>
+</html>
