@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="hi">
 <head>
@@ -14,26 +15,26 @@ body{font-family:'Hind',sans-serif;color:#2c2119;background:#fffdf9;overflow-x:h
 a{text-decoration:none}
 
 /* Top Bar */
-.top{background:linear-gradient(90deg,#0f2b5e,#1a428a,#0f2b5e);color:#fff;text-align:center;padding:10px;font-size:14px;font-weight:600;letter-spacing:0.3px}
+.top{background:linear-gradient(90deg,#0f2b5e,#1a428a,#0f2b5e);color:#fff;text-align:center;padding:10px;font-size:14px;font-weight:600;letter-spacing:.3px}
 
 /* Header */
-header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,0.95);backdrop-filter:blur(10px);display:flex;justify-content:space-between;align-items:center;padding:14px 6%;box-shadow:0 4px 25px rgba(15,43,94,0.08)}
+header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);display:flex;justify-content:space-between;align-items:center;padding:14px 6%;box-shadow:0 4px 25px rgba(15,43,94,.08)}
 .logo{display:flex;align-items:center;gap:12px}
-.symbol{width:50px;height:50px;border-radius:50%;background:linear-gradient(135deg,#fff0d4,#ffe1aa);border:2px solid #f5b942;display:grid;place-items:center;font-size:26px;box-shadow:0 4px 12px rgba(245,155,35,0.2)}
+.symbol{width:50px;height:50px;border-radius:50%;background:linear-gradient(135deg,#fff0d4,#ffe1aa);border:2px solid #f5b942;display:grid;place-items:center;font-size:26px}
 .logo h2{font-size:21px;color:#a8221b;font-weight:800;line-height:1.1}
 .logo small{display:block;color:#0f2b5e;font-size:11px;font-weight:700;letter-spacing:2px;margin-top:2px}
 nav{display:flex;gap:24px}
-nav a{font-size:15px;color:#173568;font-weight:700;transition:0.25s}
+nav a{font-size:15px;color:#173568;font-weight:700}
 nav a:hover{color:#b8291e}
 
 /* Buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:50px;padding:14px 28px;background:linear-gradient(135deg,#ffc43b,#f27413);color:#2d1606;font-size:16px;font-weight:800;cursor:pointer;box-shadow:0 8px 20px rgba(242,116,19,0.3);transition:all 0.3s ease}
-.btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(242,116,19,0.42)}
-.bluebtn{display:inline-flex;align-items:center;justify-content:center;background:#0f2b5e;color:#fff;padding:14px 26px;border-radius:50px;font-size:16px;font-weight:700;box-shadow:0 8px 20px rgba(15,43,94,0.22);transition:all 0.3s ease}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:50px;padding:14px 28px;background:linear-gradient(135deg,#ffc43b,#f27413);color:#2d1606;font-size:16px;font-weight:800;cursor:pointer;box-shadow:0 8px 20px rgba(242,116,19,.3);transition:.3s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(242,116,19,.42)}
+.bluebtn{display:inline-flex;align-items:center;justify-content:center;background:#0f2b5e;color:#fff;padding:14px 26px;border-radius:50px;font-size:16px;font-weight:700;transition:.3s}
 .bluebtn:hover{background:#183e82;transform:translateY(-2px)}
 
-/* Hero Section */
-.hero{min-height:640px;display:flex;align-items:center;padding:80px 7%;background:linear-gradient(95deg,#fffaf0 0%,rgba(255,248,235,0.94) 44%,rgba(255,248,235,0.2) 85%),url('https://images.unsplash.com/photo-1542810634-71277d95dcbb?auto=format&fit=crop&w=1800&q=85') center/cover no-repeat}
+/* Hero */
+.hero{min-height:640px;display:flex;align-items:center;padding:80px 7%;background:linear-gradient(95deg,#fffaf0 0%,rgba(255,248,235,.94) 44%,rgba(255,248,235,.2) 85%),url('https://images.unsplash.com/photo-1542810634-71277d95dcbb?auto=format&fit=crop&w=1800&q=85') center/cover no-repeat}
 .hero-content{max-width:650px}
 .tag{display:inline-block;background:#ffebc2;color:#992d14;border:1px solid #f7cf86;border-radius:30px;padding:8px 18px;font-weight:700;font-size:14px;margin-bottom:20px}
 .hero h1{font-size:clamp(42px,5.8vw,70px);line-height:1.16;color:#a8221b;font-weight:800}
@@ -41,78 +42,75 @@ nav a:hover{color:#b8291e}
 .hero p{font-size:18px;line-height:1.85;margin:22px 0 30px;color:#3d2f25;max-width:560px;font-weight:500}
 .hero-buttons{display:flex;gap:14px;flex-wrap:wrap}
 
-/* Sections Common */
+/* Common Sections */
 section{padding:85px 7%}
 .heading{text-align:center;max-width:720px;margin:0 auto 48px}
 .heading small{display:inline-block;background:#fff0d6;color:#c95b12;padding:5px 14px;border-radius:20px;font-size:14px;font-weight:800;margin-bottom:8px}
 .heading h2{font-size:clamp(30px,4vw,44px);color:#0f2b5e;font-weight:800;margin:8px 0}
 .heading p{color:#6e6154;font-size:16px;line-height:1.8}
 
-/* About Section */
+/* About */
 .about{background:#fff8eb;display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
 .about-img-wrap{position:relative}
-.about img{width:100%;height:440px;object-fit:cover;border-radius:24px;box-shadow:0 20px 45px rgba(48,35,24,0.14);border:6px solid #fff}
+.about img{width:100%;height:440px;object-fit:cover;border-radius:24px;box-shadow:0 20px 45px rgba(48,35,24,.14);border:6px solid #fff}
 .about h2{font-size:38px;color:#a8221b;font-weight:800;margin:12px 0 18px;line-height:1.25}
 .about p{font-size:16px;line-height:1.95;color:#5e5146;margin-bottom:18px}
 
 /* Mission Cards */
 .mission{background:#f4f7fc}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
-.card{border:1px solid #eadbc8;border-radius:22px;padding:18px;background:#fff;box-shadow:0 12px 30px rgba(15,43,94,0.06);transition:all 0.35s ease}
-.card:hover{transform:translateY(-8px);box-shadow:0 18px 40px rgba(15,43,94,0.12)}
+.card{border:1px solid #eadbc8;border-radius:22px;padding:18px;background:#fff;box-shadow:0 12px 30px rgba(15,43,94,.06);transition:.35s}
+.card:hover{transform:translateY(-8px);box-shadow:0 18px 40px rgba(15,43,94,.12)}
 .card img{width:100%;height:230px;object-fit:cover;border-radius:16px}
 .card h3{color:#a8221b;font-size:23px;font-weight:800;margin:16px 0 8px}
 .card p{color:#6b5f54;font-size:15px;line-height:1.8}
 
-/* Donation Section */
+/* Donation */
 .donation{background:linear-gradient(135deg,#fff4dc,#fffbf4)}
 .amounts{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;max-width:1050px;margin:0 auto}
-.amount{background:#fff;border:2px solid #efe0c4;border-radius:22px;padding:30px 14px;text-align:center;box-shadow:0 8px 24px rgba(0,0,0,0.04);transition:all 0.3s ease}
-.amount.active,.amount:hover{border-color:#e8871e;background:#fffdf8;box-shadow:0 14px 32px rgba(232,135,30,0.18);transform:translateY(-5px)}
+.amount{background:#fff;border:2px solid #efe0c4;border-radius:22px;padding:30px 14px;text-align:center;box-shadow:0 8px 24px rgba(0,0,0,.04);transition:.3s}
+.amount.active,.amount:hover{border-color:#e8871e;background:#fffdf8;box-shadow:0 14px 32px rgba(232,135,30,.18);transform:translateY(-5px)}
 .amount h3{font-size:38px;color:#0f2b5e;font-weight:800}
 .amount p{font-size:14px;color:#6e6052;font-weight:600;margin:8px 0 18px}
-.amount button{background:linear-gradient(135deg,#c93024,#a31d13);color:#fff;border:0;padding:11px 24px;border-radius:30px;font-size:15px;font-weight:700;cursor:pointer;transition:0.25s}
+.amount button{background:linear-gradient(135deg,#c93024,#a31d13);color:#fff;border:0;padding:11px 24px;border-radius:30px;font-size:15px;font-weight:700;cursor:pointer}
 .amount button:hover{transform:scale(1.04)}
-
-.custom{max-width:520px;margin:35px auto 0;background:#fff;border:1px solid #eedec3;border-radius:22px;padding:30px;text-align:center;box-shadow:0 12px 30px rgba(0,0,0,0.05)}
+.custom{max-width:520px;margin:35px auto 0;background:#fff;border:1px solid #eedec3;border-radius:22px;padding:30px;text-align:center;box-shadow:0 12px 30px rgba(0,0,0,.05)}
 .custom h3{color:#0f2b5e;font-size:21px;font-weight:800}
-.custom input{width:100%;padding:15px;border:2px solid #e6d7c1;border-radius:12px;margin:16px 0;font-size:18px;font-family:'Hind',sans-serif;text-align:center;outline:none;transition:0.25s}
+.custom input{width:100%;padding:15px;border:2px solid #e6d7c1;border-radius:12px;margin:16px 0;font-size:18px;font-family:'Hind',sans-serif;text-align:center;outline:none}
 .custom input:focus{border-color:#f59b23}
 
-/* Payment Section */
-.payment{max-width:920px;margin:auto;padding:38px;background:#fff;border:1px solid #ead9c4;border-radius:26px;display:grid;grid-template-columns:1.1fr 0.9fr;gap:35px;align-items:center;box-shadow:0 18px 45px rgba(15,43,94,0.08)}
+/* Payment and QR */
+.payment{max-width:920px;margin:auto;padding:38px;background:#fff;border:1px solid #ead9c4;border-radius:26px;display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center;box-shadow:0 18px 45px rgba(15,43,94,.08)}
 .payment h3{font-size:30px;color:#0f2b5e;font-weight:800;margin-bottom:14px;line-height:1.3}
 .payment p{line-height:1.9;color:#5e5247;font-size:16px;margin:10px 0}
 .selected-badge{display:inline-block;background:#fff2d6;color:#b8291e;font-weight:800;font-size:20px;padding:4px 14px;border-radius:10px;border:1px solid #f5cb7a}
 .qr{background:linear-gradient(135deg,#fff8eb,#ffefd1);padding:24px;border-radius:20px;text-align:center;border:1px solid #f2dbb3}
-.qr img{width:220px;height:220px;object-fit:contain;background:#fff;border-radius:14px;padding:8px;box-shadow:0 6px 18px rgba(0,0,0,0.08)}
-.qr-placeholder{padding:36px 14px;background:#fff;border:2px dashed #e7a53c;border-radius:14px}
-.qr-placeholder h3{font-size:20px;margin:8px 0 4px}
+.qr img{width:100%;max-width:280px;height:auto;object-fit:contain;background:#fff;border-radius:14px;padding:8px;box-shadow:0 6px 18px rgba(0,0,0,.08)}
 .qr p{font-weight:700;color:#0f2b5e;margin-top:12px}
 
 /* Gallery */
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.gallery img{width:100%;height:260px;object-fit:cover;border-radius:20px;box-shadow:0 10px 25px rgba(0,0,0,0.08);transition:0.35s ease}
+.gallery img{width:100%;height:260px;object-fit:cover;border-radius:20px;box-shadow:0 10px 25px rgba(0,0,0,.08);transition:.35s}
 .gallery img:hover{transform:scale(1.03)}
 
-/* Impact Banner */
+/* Impact */
 .impact{background:linear-gradient(135deg,#0f2b5e,#19418a);text-align:center;color:#fff}
 .impact h2{font-size:clamp(30px,4vw,42px);font-weight:800;margin-bottom:16px}
 .impact p{max-width:720px;margin:0 auto 28px;font-size:17px;line-height:1.95;color:#e6edff}
 
-/* Clean Premium Footer (Without Contact Placeholders) */
+/* Footer */
 footer{background:#1b1513;color:#fff;padding:55px 7% 24px}
 .footer-grid{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:40px;margin-bottom:35px}
 .footer-brand{max-width:460px}
 footer h3{color:#ffbd46;font-size:22px;margin-bottom:12px}
 footer p{font-size:15px;color:#d6c7b8;line-height:1.9}
 .footer-links{display:flex;gap:24px;flex-wrap:wrap;margin-top:10px}
-.footer-links a{font-size:15px;color:#e6d8ca;font-weight:600;transition:0.2s}
+.footer-links a{font-size:15px;color:#e6d8ca;font-weight:600}
 .footer-links a:hover{color:#ffbd46}
-.copy{text-align:center;border-top:1px solid rgba(255,255,255,0.14);padding-top:20px;font-size:13px;color:#b8a796}
+.copy{text-align:center;border-top:1px solid rgba(255,255,255,.14);padding-top:20px;font-size:13px;color:#b8a796}
 
-/* Floating CTA */
-.floating{position:fixed;bottom:20px;right:20px;background:linear-gradient(135deg,#199450,#11703b);color:#fff;padding:14px 24px;border-radius:50px;font-size:15px;font-weight:800;z-index:99;box-shadow:0 8px 24px rgba(17,112,59,0.35);transition:0.3s}
+/* Floating Button */
+.floating{position:fixed;bottom:20px;right:20px;background:linear-gradient(135deg,#199450,#11703b);color:#fff;padding:14px 24px;border-radius:50px;font-size:15px;font-weight:800;z-index:99;box-shadow:0 8px 24px rgba(17,112,59,.35);transition:.3s}
 .floating:hover{transform:translateY(-3px)}
 
 /* Responsive */
@@ -129,7 +127,7 @@ header{padding:12px 4%}
 .logo h2{font-size:17px}
 .hero{min-height:580px;padding:55px 6%;background-position:62% center}
 .hero h1{font-size:40px}
-.hero p{font-size:15px;background:rgba(255,255,255,0.85);padding:12px;border-radius:12px}
+.hero p{font-size:15px;background:rgba(255,255,255,.85);padding:12px;border-radius:12px}
 section{padding:60px 6%}
 .cards{grid-template-columns:1fr}
 .amount h3{font-size:30px}
@@ -148,7 +146,10 @@ section{padding:60px 6%}
 <header>
 <div class="logo">
 <div class="symbol">🤝</div>
-<div><h2>मानव सेवा फाउंडेशन</h2><small>सेवा • सहयोग • मानवता</small></div>
+<div>
+<h2>मानव सेवा फाउंडेशन</h2>
+<small>सेवा • सहयोग • मानवता</small>
+</div>
 </div>
 <nav>
 <a href="#home">होम</a>
@@ -259,13 +260,14 @@ section{padding:60px 6%}
 </div>
 </section>
 
-<!-- भुगतान -->
+<!-- भुगतान और QR कोड -->
 <section id="payment">
 <div class="heading">
-<small>आसान और सुरक्षित भुगतान</small>
+<small>आसान भुगतान</small>
 <h2>स्कैन करें और दान करें</h2>
-<p>नीचे दिए गए आधिकारिक QR कोड या UPI से सीधा सहयोग करें।</p>
+<p>नीचे दिए गए QR कोड को किसी भी UPI ऐप से स्कैन करें।</p>
 </div>
+
 <div class="payment">
 <div>
 <h3>आपका सहयोग, बच्चों की मुस्कान ❤️</h3>
@@ -276,15 +278,20 @@ section{padding:60px 6%}
 <button class="btn" onclick="payNow()">UPI से भुगतान करें</button>
 </div>
 </div>
+
 <div class="qr">
-<img src="WhatsApp Image 2026-12-11 at 1.32.19 PM.jpeg" alt="आधिकारिक भुगतान QR कोड"
-onerror="this.style.display='none';document.getElementById('qrHelp').style.display='block'">
-<div id="qrHelp" class="qr-placeholder" style="display:none">
-<div style="font-size:46px">📱</div>
-<h3>QR इमेज नहीं मिली</h3>
-<p style="font-size:13px;color:#77685a;font-weight:500">WhatsApp Image 2026-12-11 at 1.32.19 PM.jpeg को HTML फाइल के साथ उसी फ़ोल्डर में रखें</p>
-</div>
+<h3 style="color:#0f2b5e;margin-bottom:15px">📱 स्कैन करें और दान करें</h3>
+
+<img
+src="WhatsApp Image 2026-12-11 at 1.32.19 PM.webp"
+alt="मानव सेवा फाउंडेशन का भुगतान QR कोड"
+onerror="this.alt='QR इमेज नहीं मिली';this.style.border='2px dashed #b8291e';"
+>
+
 <p>किसी भी UPI ऐप से स्कैन करें</p>
+<p style="font-size:14px;color:#66584b">
+आपका छोटा सा सहयोग बच्चों के भोजन में मदद करेगा। ❤️
+</p>
 </div>
 </div>
 </section>
@@ -317,6 +324,7 @@ onerror="this.style.display='none';document.getElementById('qrHelp').style.displ
 <a href="#donate" class="btn">अभी दान करें</a>
 </section>
 
+<!-- Footer -->
 <footer>
 <div class="footer-grid">
 <div class="footer-brand">
@@ -341,7 +349,7 @@ onerror="this.style.display='none';document.getElementById('qrHelp').style.displ
 <a href="#donate" class="floating">❤️ दान करें</a>
 
 <script>
-// यहाँ अपनी असली UPI ID डालें (उदाहरण: "yourname@okaxis")
+// अपनी वास्तविक UPI ID यहाँ डालें
 const UPI_ID="YOUR-UPI-ID@BANK";
 const PAYEE="Manav Seva Foundation";
 let amount=101;
@@ -380,5 +388,6 @@ tn:"Food Donation"
 window.location.href="upi://pay?"+params.toString();
 }
 </script>
+
 </body>
 </html>
