@@ -277,12 +277,12 @@ section{padding:60px 6%}
 </div>
 </div>
 <div class="qr">
-<img src="your-payment-qr.png" alt="आधिकारिक भुगतान QR कोड"
+<img src="WhatsApp Image 2026-12-11 at 1.32.19 PM.jpeg" alt="आधिकारिक भुगतान QR कोड"
 onerror="this.style.display='none';document.getElementById('qrHelp').style.display='block'">
-<div id="qrHelp" class="qr-placeholder">
+<div id="qrHelp" class="qr-placeholder" style="display:none">
 <div style="font-size:46px">📱</div>
-<h3>अपना QR कोड लगाएं</h3>
-<p style="font-size:13px;color:#77685a;font-weight:500">अपनी वास्तविक QR इमेज फाइल जोड़ें</p>
+<h3>QR इमेज नहीं मिली</h3>
+<p style="font-size:13px;color:#77685a;font-weight:500">WhatsApp Image 2026-12-11 at 1.32.19 PM.jpeg को HTML फाइल के साथ उसी फ़ोल्डर में रखें</p>
 </div>
 <p>किसी भी UPI ऐप से स्कैन करें</p>
 </div>
@@ -341,6 +341,7 @@ onerror="this.style.display='none';document.getElementById('qrHelp').style.displ
 <a href="#donate" class="floating">❤️ दान करें</a>
 
 <script>
+// यहाँ अपनी असली UPI ID डालें (उदाहरण: "yourname@okaxis")
 const UPI_ID="YOUR-UPI-ID@BANK";
 const PAYEE="Manav Seva Foundation";
 let amount=101;
@@ -366,7 +367,7 @@ document.getElementById('payment').scrollIntoView({behavior:'smooth'});
 
 function payNow(){
 if(UPI_ID==="YOUR-UPI-ID@BANK"){
-alert("पहले अपनी वास्तविक UPI ID कोड में जोड़ें।");
+alert("पहले कोड में अपनी वास्तविक UPI ID जोड़ें।");
 return;
 }
 let params=new URLSearchParams({
